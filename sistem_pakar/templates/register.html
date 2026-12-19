@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block content %}<div class="form-card">
+    <h2>Registrasi</h2>
+    <form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><label
+            class="form-label mt-3">Nama</label><input class="form-control" name="name" required><label
+            class="form-label mt-3">Email</label><input class="form-control" type="email" name="email" required><label
+            class="form-label mt-3">Kata sandi (min. 8 karakter)</label><input class="form-control" type="password"
+            name="password" minlength="8" required><button class="btn btn-primary w-100 mt-4">Buat akun</button></form>
+</div>{% endblock %}

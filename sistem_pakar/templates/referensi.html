@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}<h2>Referensi ilmiah</h2>{% for r in rows %}<div class="panel mb-3">
+    <h5>{{r.kode}} — {{r.judul}}</h5>
+    <p>{{r.catatan}}</p><a href="{{r.url}}">Buka sumber</a>
+</div>{% endfor %}<p>Bobot CF adalah skor model penelitian, bukan probabilitas medis. Kategori dapat tumpang tindih.</p>
+{% endblock %}

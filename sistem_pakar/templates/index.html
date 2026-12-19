@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block title %}Beranda | AsmaCare{% endblock %}{% block content %}
+<section class="hero p-5 rounded-4"><span class="badge text-bg-light mb-3">SISTEM PAKAR</span>
+    <h1 class="display-5 fw-bold">Kenali pola gejala pernapasan.</h1>
+    <p class="lead col-lg-8">Aplikasi sistem pakar berbasis Certainty Factor untuk mempelajari proses
+        konsultasi dan pengelolaan basis pengetahuan.</p><a class="btn btn-light btn-lg mt-2"
+        href="{{ url_for('register') }}">Mulai konsultasi</a>
+</section>
+<div class="alert alert-warning mt-4"><b>Catatan keselamatan:</b> Hasil aplikasi ini bukan diagnosis. Jika mengalami sesak berat atau kondisi darurat,
+    segera cari pertolongan medis.</div>{% endblock %}

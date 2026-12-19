@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Log Aktivitas</h2>{% for r in rows %}<div class="list-row">{{r.waktu}} — {{r.name or 'Sistem'}}: {{r.aktivitas}}</div>{% else %}<p>Belum ada aktivitas.</p>{% endfor %}{% endblock %}

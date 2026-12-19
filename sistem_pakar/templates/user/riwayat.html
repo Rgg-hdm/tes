@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Riwayat Konsultasi</h2>{% for r in items %}<a class="list-row d-block text-decoration-none" href="{{url_for('hasil',konsultasi_id=r.id)}}">{{r.tanggal}} — {{r.hasil}} <span class="float-end">{{'%.1f'|format(r.nilai_cf*100)}}%</span></a>{% else %}<p>Belum ada riwayat.</p>{% endfor %}{% endblock %}

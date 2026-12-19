@@ -1,0 +1,18 @@
+{% extends 'base.html' %}{% block content %}<h2>Dashboard Pengguna</h2>
+<p>Selamat datang, {{current_user}}.</p>
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="stat"><small>Total konsultasi</small>
+            <h2>{{total}}</h2>
+        </div>
+    </div>
+    <div class="col-md-4"><a class="stat d-block text-decoration-none" href="{{url_for('konsultasi')}}">
+            <h4>Mulai konsultasi →</h4><small>Isi gejala yang dirasakan</small>
+        </a></div>
+    <div class="col-md-4"><a class="stat d-block text-decoration-none" href="{{url_for('riwayat')}}">
+            <h4>Riwayat →</h4><small>Lihat konsultasi sebelumnya</small>
+        </a></div>
+</div>
+<h4 class="mt-4">Konsultasi terbaru</h4>{% for r in recent %}<div class="list-row">{{r.tanggal}} — {{r.hasil}}
+    ({{'%.1f'|format(r.nilai_cf*100)}}%)</div>{% else %}<p class="text-muted">Belum ada konsultasi.</p>{% endfor %}{%
+endblock %}

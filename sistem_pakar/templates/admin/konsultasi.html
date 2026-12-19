@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Data Konsultasi</h2>{% for r in rows %}<div class="list-row">{{r.tanggal}} — {{r.name}} — {{r.hasil}} <b class="float-end">{{'%.1f'|format(r.nilai_cf*100)}}%</b></div>{% else %}<p>Belum ada konsultasi.</p>{% endfor %}{% endblock %}
